@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="250" viewBox="0 0 1440 250">
+<rect width="1440" height="250" fill="none"/>
+<path d="M92 55H1360" fill="none" stroke="#77777d" stroke-width="1.6"/>
+<path d="M1350 47L1362 55L1350 63" fill="none" stroke="#77777d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#111114" stroke="#bdbdc2" stroke-width="1.5">
+  <circle cx="110" cy="55" r="20"/>
+  <circle cx="350" cy="55" r="20"/>
+  <circle cx="590" cy="55" r="20"/>
+  <circle cx="830" cy="55" r="20"/>
+  <circle cx="1070" cy="55" r="20"/>
+  <circle cx="1270" cy="55" r="20"/>
+</g>
+
+<g fill="none" stroke="#e5e5e7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <!-- code -->
+  <g transform="translate(110 55)">
+    <path d="M-5 -8L-12 0L-5 8M5 -8L12 0L5 8M2 -10L-2 10"/>
+  </g>
+  <!-- client -->
+  <g transform="translate(350 55)">
+    <rect x="-10" y="-4" width="20" height="13" rx="2"/>
+    <path d="M-4 -4V-8H4V-4M-10 1H10M-2 1V4"/>
+  </g>
+  <!-- technician -->
+  <g transform="translate(590 55)">
+    <path d="M-10 -8H10V6H-10Z M-6 -4H6M-6 0H4"/>
+    <path d="M0 6L-3 12L0 10L3 12L2 6"/>
+  </g>
+  <!-- Instructor -->
+  <g transform="translate(830 55)">
+    <rect x="-11" y="-9" width="22" height="15" rx="1"/>
+    <path d="M0 6V11M-6 11H6M-7 -4L-3 0L5 -6"/>
+  </g>
+  <!-- Bachelor -->
+  <g transform="translate(1070 55)">
+    <path d="M-12 -2L0 -8L12 -2L0 4Z"/>
+    <path d="M-8 1V7Q0 13 8 7V1M12 -2V7"/>
+  </g>
+  <!-- Master -->
+  <g transform="translate(1270 55)">
+    <path d="M-12 -8Q-5 -10 0 -5Q5 -10 12 -8V8Q5 6 0 11Q-5 6 -12 8Z"/>
+    <path d="M0 -5V11"/>
+  </g>
+</g>
+
+<g font-family="Arial,sans-serif" text-anchor="middle">
+  <g fill="#f0f0f2" font-size="21" font-weight="600">
+    <text x="110" y="112">2015</text>
+    <text x="350" y="112">2020</text>
+    <text x="590" y="112">2023</text>
+    <text x="830" y="112">2025</text>
+    <text x="1070" y="112">2026</text>
+    <text x="1270" y="112">2026</text>
+  </g>
+  <g fill="#b8b8bd" font-size="16">
+    <text x="110" y="140">Started developing</text>
+    <text x="350" y="140">Client work</text>
+    <text x="590" y="140">IT Technician Diploma</text>
+    <text x="830" y="140">Programming Instructor</text>
+    <text x="1070" y="140">B.Sc. Informatics</text>
+    <text x="1270" y="140">M.Sc. Informatics</text>
+    <text x="1270" y="163" font-size="13" fill="#85858c">Ongoing</text>
+  </g>
+</g>
+
+</svg>
+
