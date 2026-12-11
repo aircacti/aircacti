@@ -5,9 +5,8 @@
   </linearGradient>
 </defs>
 
-<rect width="1200" height="250" rx="8" fill="#0b0b0d"/>
-<path d="M0 218H1200" stroke="#343438"/>
-<path d="M35 28H1165M35 28V218" stroke="#202024" fill="none"/>
+<rect width="1200" height="250" rx="8" fill="none"/>
+
 <text x="75" y="160" font-family="Georgia,serif" font-size="154" fill="url(#g)">λ</text>
 <path d="M230 45V188" stroke="#55555a"/>
 
