@@ -42,7 +42,7 @@ Full Stack Developer specializing in PHP, building web applications, backend sys
 |:--|:--|:--|
 | [**igis** ↗](https://github.com/aircacti/igis) | PHP framework with MVC architecture and reusable application components. | `PHP` |
 | [**LambdaUpdate** ↗](https://github.com/aircacti/LambdaUpdate) | Minecraft server plugin for update, restart and backup automation. | `Java` |
-| [**PyTraffic** ↗](https://github.com/aircacti/PyTraffic) | Python tool for traffic analysis and visualization. | `Python` |
+| [**PyTraffic** ↗](https://github.com/aircacti/PyTraffic) | Python-based network monitor for detecting connections to configured unsafe domains using packet inspection and real-time notifications. | `Python` |
 | [**Other Projects**](# "Source code is not publicly available.") | 🔒 Client projects with non-public source code, including online examination systems, custom WordPress plugins and websites, go-kart booking and ticketing platforms, large-scale multiplayer infrastructure, and Windows desktop applications. Features include randomized exams, automated testing, third-party API integrations, real-time data synchronization, authentication, administration panels and time tracking. | `PHP` · `WordPress` · `Laravel` · `JavaScript` · `MySQL` · `Redis` · `Docker` · `C#` · `.NET` · `WinForms` |
 
 
