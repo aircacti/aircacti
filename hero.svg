@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+<defs>
+  <linearGradient id="g" x1="0" x2="1">
+	  <stop stop-color="#f4f4f5"/><stop offset="1" stop-color="#77777d"/>
+  </linearGradient>
+</defs>
+
+<rect width="1200" height="250" rx="8" fill="#0b0b0d"/>
+<path d="M0 218H1200" stroke="#343438"/>
+<path d="M35 28H1165M35 28V218" stroke="#202024" fill="none"/>
+<text x="75" y="160" font-family="Georgia,serif" font-size="154" fill="url(#g)">λ</text>
+<path d="M230 45V188" stroke="#55555a"/>
+
+<text x="278" y="103" font-family="monospace" font-size="58" letter-spacing="3" fill="#f2f2f3">aircacti</text>
+<text x="282" y="145" font-family="Arial,sans-serif" font-size="22" letter-spacing="6" fill="#a5a5aa">FULL STACK DEVELOPER</text>
+<text x="282" y="180" font-family="Arial,sans-serif" font-size="19" fill="#d0d0d3">Building complete PHP applications, backend systems</text>
+<text x="282" y="205" font-family="Arial,sans-serif" font-size="19" fill="#d0d0d3">and custom software beyond the web.</text>
+
+</svg>
+
