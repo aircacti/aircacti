@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100">
+
+<path d="M0 50H430L470 20H740L780 50H1200" stroke="#626268" stroke-width="1.5" fill="none"/>
+<path d="M560 50l18-18 18 18M610 50l18-18 18 18" stroke="#a8a8ad" stroke-width="2" fill="none"/>
+<circle cx="1150" cy="50" r="4" fill="#c9c9ce"/>
+
+</svg>
